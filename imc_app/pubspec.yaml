@@ -1,0 +1,24 @@
+name: imc_app
+description: "Application de calcul de l'IMC - II-Master BDCC 1"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # (img1.png, img2.png, img3.png, img4.png, img5.png) dans assets/images/
+assets:
+  - assets/images/
